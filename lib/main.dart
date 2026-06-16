@@ -1,4 +1,12 @@
-import 'package:ecommerce_app/Screens/splash.dart';
+
+
+import 'package:ecommerce_app/Screens/categories.dart';
+
+
+
+
+
+
 import 'package:flutter/material.dart';
 
 void main() {
@@ -8,7 +16,8 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      home: Splash(), // استدعاء الصفحة
+      home: category(),
+      // استدعاء الصفحة
     );
   }
 
